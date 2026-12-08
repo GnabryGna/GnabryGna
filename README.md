@@ -2,13 +2,18 @@
 
 ####  Hi!👋 Welcome to my github profile !
 
-####  My research interests focus on RL and its real-world applications to embodied intelligence.
-####  Specifically, my focus lies in Meta-RL and VLA foundation models.  
+####  My research interests focus on RL and its real-world applications.
+####  Specifically, my focus lies in Robot foundation models.  
+
+<br></br>
+:book: Work
+#### 2027.1 ~ current - LG CNS, Future Robotics Lab.
+<br>
 
 <br></br>
 :book: Education
-#### 2025.3 ~ current - COLab, Hanyang Univ.
-#### 2019.3 ~ 2025.2 - B.S, Division of AI Convergence Engineering, Dongguk Univ.
+#### 2025.3 ~ 2027.2 - COLab, Hanyang Univ.
+#### 2019.3 ~ 2025.2 - B.S, Multimedia Engineering, Dongguk Univ.
 <br>
 
 
