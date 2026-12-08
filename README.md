@@ -6,12 +6,12 @@
 ####  Specifically, my focus lies in Robot foundation models.  
 
 <br></br>
-:book: Work
+Work
 #### 2027.1 ~ current - LG CNS, Future Robotics Lab.
 <br>
 
 <br></br>
-:book: Education
+Education
 #### 2025.3 ~ 2027.2 - COLab, Hanyang Univ.
 #### 2019.3 ~ 2025.2 - B.S, Multimedia Engineering, Dongguk Univ.
 <br>
